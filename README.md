@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24727233.svg)](https://doi.org/10.5281/zenodo.24727233)
+
 # Bayesian Latent Class Model for Heterogeneity of Treatment Effect
 
 Code accompanying:
